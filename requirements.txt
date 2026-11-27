@@ -1,0 +1,6 @@
+opencv-contrib-python<5.0
+deepface
+tf-keras
+pandas
+numpy
+scikit-learn
